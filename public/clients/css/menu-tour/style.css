@@ -1,0 +1,120 @@
+/* --- CSS Cho Menu Chính (Top Bar) --- */
+.main-nav {
+    background-color: #fff;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center!important;
+}
+
+.navbar-nav > li {
+    position: relative;
+    padding: 0 15px;
+}
+
+.navbar-nav a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 0;
+    display: block;
+}
+
+.navbar-nav a:hover {
+    color: #007bff;
+}
+
+/* --- Mega Menu --- */
+.mega-menu-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 20px 0;
+    width: 950px; /* chỉnh tuỳ */
+}
+
+/* center mega menu theo đúng menu DU LỊCH */
+.du-lich {
+    position: relative;
+}
+
+.du-lich .mega-menu-dropdown {
+    left:50% !important;
+    transform:translateX(-50%) !important;
+}
+
+.mega-menu-inner {
+    padding: 0 20px;
+    display: flex;
+}
+
+/* đảo cột để Miền Trung nằm chính giữa */
+.mega-menu-inner .menu-column:nth-child(1){ order:1; }
+.mega-menu-inner .menu-column:nth-child(2){ order:0; } /* miền trung */
+.mega-menu-inner .menu-column:nth-child(3){ order:2; }
+
+.menu-column {
+    flex: 1;
+    padding: 0 15px;
+    border-right: 1px solid #eee;
+}
+
+.menu-column:last-child {
+    border-right: none;
+}
+
+.column-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.country-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.country-list li {
+    margin-bottom: 8px;
+}
+
+.country-list a {
+    color: #555;
+    font-weight: 400;
+    font-size: 15px;
+    padding: 2px 0;
+}
+
+.country-list a.view-all {
+    color: #007bff;
+    font-weight: 600;
+    margin-top: 5px;
+    display: inline-block;
+}
+
+/* SHOW dropdown on hover */
+.menu-item-has-children:hover > .mega-menu-dropdown {
+    display: block;
+}
+
+/* responsive */
+@media(max-width:992px){
+    .du-lich .mega-menu-dropdown{
+        transform:translateX(-50%);
+        width:100%;
+    }
+}

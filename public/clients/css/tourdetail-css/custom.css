@@ -1,0 +1,853 @@
+/* ===== CSS SỬA ĐỔI ĐỂ KHỚP VỚI THIẾT KẾ TRONG HÌNH ===== */
+
+/* Container và Layout */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container-fluid {
+    width: 100%;
+    padding: 0 15px;
+}
+
+/* Header và Breadcrumb */
+.page-banner-two {
+    background-color: #f8f9fa;
+    padding: 15px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.banner-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.page-banner-two .page-title {
+    color: #333;
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 0;
+}
+
+.breadcrumb {
+    margin-bottom: 0;
+    padding: 8px 0;
+    background: transparent;
+}
+
+.breadcrumb ol {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 10px;
+}
+
+.breadcrumb ol li {
+    font-size: 14px;
+    color: #6c757d;
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumb ol li:not(:last-child):after {
+    content: ">";
+    margin-left: 10px;
+    color: #6c757d;
+}
+
+.breadcrumb ol li a {
+    color: #6c757d;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.breadcrumb ol li a:hover {
+    color: #ff7e5f;
+}
+
+.breadcrumb ol li:last-child {
+    color: #ff7e5f;
+    font-weight: 500;
+}
+
+/* Gallery Tour - SỬA LẠI CHO GIỐNG ẢNH */
+.tour-gallery {
+    padding: 30px 0 20px;
+}
+
+.tour-gallery .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -5px;
+}
+
+.tour-gallery .col-lg-4,
+.tour-gallery .col-md-6 {
+    padding: 0 5px;
+}
+
+.gallery-item {
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Cột giữa - ảnh lớn */
+.tour-gallery .col-lg-4:nth-child(2) .gallery-item {
+    height: 515px;
+}
+
+.tour-gallery .col-lg-4:nth-child(2) .gallery-item img {
+    height: 100%;
+}
+
+/* Cột trái và phải - 2 ảnh nhỏ */
+.tour-gallery .col-lg-4:first-child .gallery-item,
+.tour-gallery .col-lg-4:last-child .gallery-item {
+    height: 250px;
+}
+
+.gallery-more-btn {
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Tour Header */
+.tour-header-area {
+    padding: 25px 0 15px;
+}
+
+.tour-header-content .location {
+    color: #ff7e5f;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.tour-header-content h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+    color: #333;
+    line-height: 1.2;
+}
+
+.ratting {
+    color: #ffc107;
+    font-size: 14px;
+}
+
+.ratting span {
+    color: #666;
+    font-size: 13px;
+    margin-left: 8px;
+}
+
+.tour-header-social {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.tour-header-social a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.tour-header-social a:hover {
+    color: #ff7e5f;
+}
+
+.tour-header-social a i {
+    font-size: 16px;
+}
+
+/* Tour Details */
+.tour-details-page {
+    padding: 30px 0 50px;
+}
+
+.tour-details-content h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 25px 0 15px;
+    color: #2c3e50;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #ff7e5f;
+}
+
+.tour-details-content p {
+    margin-bottom: 20px;
+    color: #555;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* Include/Exclude Services */
+.tour-include-exclude h5 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.list-style-one {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.list-style-one li {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #f8f9fa;
+    font-size: 14px;
+}
+
+.list-style-one li:last-child {
+    border-bottom: none;
+}
+
+.list-style-one.check li {
+    color: #28a745;
+}
+
+.list-style-one:not(.check) li {
+    color: #dc3545;
+}
+
+.list-style-one li i {
+    font-size: 14px;
+    width: 16px;
+}
+
+/* Activities */
+.tour-activities {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 25px 0 35px;
+}
+
+.tour-activity-item {
+    background: white;
+    padding: 15px 10px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+}
+
+.tour-activity-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.tour-activity-item i {
+    font-size: 22px;
+    color: #ff7e5f;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.tour-activity-item b {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Accordion Timeline */
+.accordion-two .accordion-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+}
+
+.accordion-two .accordion-header button {
+    background: #f8f9fa;
+    color: #333;
+    font-weight: 600;
+    padding: 16px 20px;
+    width: 100%;
+    text-align: left;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.accordion-two .accordion-header button:hover {
+    background: #ff7e5f;
+    color: white;
+}
+
+.accordion-two .accordion-header button .accordion-icon {
+    transition: transform 0.3s ease;
+    color: #666;
+    font-size: 14px;
+}
+
+.accordion-two .accordion-header button[aria-expanded="true"] .accordion-icon {
+    transform: rotate(180deg);
+    color: #ff7e5f;
+}
+
+.accordion-two .accordion-body {
+    padding: 20px;
+    background: white;
+    line-height: 1.6;
+    color: #555;
+    border-top: 1px solid #e9ecef;
+    font-size: 14px;
+}
+
+/* Reviews */
+.clients-reviews {
+    background: #2c3e50;
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0 50px;
+}
+
+.clients-reviews .left {
+    flex: 1;
+    min-width: 140px;
+    text-align: center;
+}
+
+.clients-reviews .left b {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.clients-reviews .left span {
+    font-size: 13px;
+    color: #bdc3c7;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.clients-reviews .right {
+    flex: 2;
+    min-width: 280px;
+}
+
+.ratting-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    gap: 12px;
+}
+
+.ratting-item .title {
+    width: 90px;
+    font-size: 13px;
+    color: #ecf0f1;
+}
+
+.ratting-item .line {
+    flex: 1;
+    height: 6px;
+    background: #34495e;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.ratting-item .line span {
+    display: block;
+    height: 100%;
+    background: #ff7e5f;
+    border-radius: 3px;
+}
+
+.ratting-item .ratting {
+    width: 100px;
+    text-align: right;
+    color: #ffc107;
+    font-size: 13px;
+}
+
+/* Comments */
+.comments {
+    margin: 25px 0 50px;
+}
+
+.comment-body {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.comment-child {
+    margin-left: 60px;
+}
+
+.author-thumb {
+    flex: 0 0 50px;
+}
+
+.author-thumb img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.comment-body .content h6 {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #333;
+    font-size: 15px;
+}
+
+.comment-body .content .ratting {
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.comment-body .content .time {
+    color: #6c757d;
+    font-size: 12px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.comment-body .content p {
+    line-height: 1.6;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+}
+
+.read-more {
+    color: #ff7e5f;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.3s ease;
+    font-size: 13px;
+}
+
+.read-more:hover {
+    color: #e55a4c;
+    gap: 6px;
+}
+
+/* Comment Form */
+.comment-form {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    margin: 25px 0 50px;
+}
+
+.comment-review-wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.comment-ratting-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.comment-ratting-item .title {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+}
+
+.comment-ratting-item .ratting {
+    color: #ffc107;
+    font-size: 13px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #333;
+    font-size: 14px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #ff7e5f;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 126, 95, 0.2);
+}
+
+/* Sidebar */
+.blog-sidebar {
+    position: sticky;
+    top: 90px;
+}
+
+.widget {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.widget-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #2c3e50;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #ff7e5f;
+}
+
+/* Booking Widget - GIỮ NGUYÊN THEO THIẾT KẾ ẢNH */
+.widget-booking {
+    background: #fafaf8;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #e9ecef;
+}
+
+.widget-booking .date,
+.widget-booking .time {
+    margin-bottom: 18px;
+}
+
+.widget-booking b {
+    font-weight: 600;
+    font-size: 14px;
+    color: #1a1a1a;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.widget-booking input[type="date"] {
+    width: 100%;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 13px;
+    color: #333;
+    background: white;
+}
+
+.widget-booking .time {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.widget-booking hr {
+    border: none;
+    border-top: 1px solid #e9ecef;
+    margin: 18px 0;
+}
+
+.widget-booking h6 {
+    font-weight: 600;
+    font-size: 14px;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+}
+
+.tickets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tickets li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 13px;
+}
+
+.tickets li:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.tickets .price {
+    font-weight: 600;
+    color: #ff7e5f;
+}
+
+.tickets select {
+    width: 55px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.radio-filter {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 0;
+}
+
+.radio-filter li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.radio-filter li:last-child {
+    margin-bottom: 0;
+}
+
+.radio-filter li label {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    color: #333;
+}
+
+.radio-filter li label span {
+    font-weight: 500;
+    color: #ff7e5f;
+}
+
+.form-check-input {
+    width: 14px;
+    height: 14px;
+    accent-color: #4caf50;
+}
+
+/* Buttons */
+.theme-btn {
+    background: #ff7e5f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-align: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.theme-btn:hover {
+    background: #e55a4c;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(255, 126, 95, 0.3);
+    color: white;
+}
+
+.theme-btn.style-two {
+    background-color: #4caf50;
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px 20px;
+}
+
+.theme-btn.style-two:hover {
+    background-color: #43a047;
+}
+
+/* Newsletter */
+.newsletter-three {
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    color: white;
+    padding: 50px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.newsletter-content-part h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.newsletter-content-part p {
+    font-size: 15px;
+    opacity: 0.95;
+    margin-bottom: 20px;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+    max-width: 450px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.newsletter-image-part {
+    height: 250px;
+    border-radius: 8px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 15px;
+    }
+}
+
+@media (max-width: 992px) {
+    .tour-activities {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .tour-gallery .col-lg-4:nth-child(2) .gallery-item {
+        height: 300px;
+    }
+    
+    .clients-reviews {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .comment-review-wrap {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .tour-activities {
+        grid-template-columns: 1fr;
+    }
+    
+    .tour-gallery .col-lg-4:nth-child(2) .gallery-item {
+        height: 250px;
+    }
+    
+    .comment-review-wrap {
+        grid-template-columns: 1fr;
+    }
+    
+    .comment-child {
+        margin-left: 30px;
+    }
+    
+    .banner-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .tour-header-social {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 576px) {
+    .page-banner-two .page-title {
+        font-size: 20px;
+    }
+    
+    .tour-header-content h2 {
+        font-size: 22px;
+    }
+    
+    .tour-details-content h3 {
+        font-size: 18px;
+    }
+    
+    .comment-body {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .author-thumb {
+        margin-bottom: 12px;
+    }
+    
+    .comment-child {
+        margin-left: 0;
+    }
+    
+    .gallery-item img {
+        height: 200px;
+    }
+    
+    .tour-gallery .col-lg-4:nth-child(2) .gallery-item {
+        height: 200px;
+    }
+}

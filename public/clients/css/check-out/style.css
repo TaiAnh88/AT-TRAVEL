@@ -1,0 +1,488 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .booking {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .booking__ttl {
+            font-size: 24px;
+            font-weight: bold;
+            padding: 20px;
+            background: #f8f8f8;
+            border-bottom: 1px solid #e0e0e0;
+            color: #2c3e50;
+        }
+
+        .c-wrap {
+            display: flex;
+        }
+
+        .c-wrap__cont {
+            flex: 1;
+            padding: 20px;
+            border-right: 1px solid #e0e0e0;
+        }
+
+        .c-wrap__side {
+            width: 300px;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+
+        .etrInput {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .etrInput__ttl {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .etrInput__flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .col50 {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .grInput {
+            margin-bottom: 15px;
+        }
+
+        .grInput__label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+
+        .grInput__label em {
+            color: #e74c3c;
+        }
+
+        .grInput__value input,
+        .grInput__value textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            background: white;
+        }
+
+        .grInput__value input:focus,
+        .grInput__value textarea:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+
+        .bgBabyBlue {
+            background: #f0f8ff;
+            padding: 15px;
+            border-radius: 4px;
+            border: 1px solid #ddeeff;
+        }
+
+        /* Passenger counter */
+        .grInput--flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            background: white;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            margin-bottom: 10px;
+        }
+
+        .grInput__number {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-tai {
+            width: 30px;
+            height: 30px;
+            border: 1px solid #3498db;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+            color: #fff;
+            background: #f85959;
+        }
+
+        .btn-tai:hover {
+            background: #3498db;
+            color: white;
+        }
+
+        .btn--sub:before {
+            content: '-';
+        }
+
+        .btn--add:before {
+            content: '+';
+        }
+
+        .number {
+            width: 40px;
+            text-align: center;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            background: transparent;
+        }
+
+        /* Checkbox styling */
+        .grChkbox {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .chkBox {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+
+        .chkBox input {
+            display: none;
+        }
+
+        .chkmark {
+            position: relative;
+            padding-left: 30px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .chkBox--square .chkmark:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 18px;
+            height: 18px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            background: white;
+        }
+
+        .chkBox--square input:checked + .chkmark:before {
+            background: #3498db;
+            border-color: #3498db;
+        }
+
+        .chkBox--square input:checked + .chkmark:after {
+            content: '✓';
+            position: absolute;
+            left: 4px;
+            top: -1px;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        /* Payment options */
+        .payment-opt {
+            list-style: none;
+        }
+
+        .payment-opt li {
+            margin-bottom: 10px;
+            padding: 12px;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+        }
+
+        .paymentIco {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+            background: #f8f9fa;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            font-weight: bold;
+            color: #3498db;
+        }
+
+        .payment-note {
+            margin-top: 10px;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            display: none;
+        }
+
+        input:checked ~ .payment-note {
+            display: block;
+        }
+
+        .payment-note .title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+
+        .lst li {
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .lst li:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .ttl {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .add {
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 5px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .add--location:before {
+            content: '📍';
+            position: absolute;
+            left: 0;
+        }
+
+        .add--calendar:before {
+            content: '📅';
+            position: absolute;
+            left: 0;
+        }
+
+        /* Privacy section */
+        .privacy {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+
+        .privacy__txt {
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        .privacy__check {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .privacy__check .txt {
+            flex: 1;
+            font-size: 13px;
+        }
+
+        .privacy__check a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .privacy__check a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sidebar styling */
+        .tour-choosen {
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: white;
+        }
+
+        .c-code {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .c-code .ttl {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+
+        .c-code .txt {
+            color: #3498db;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .from-to {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 8px;
+            background: #f8f9fa;
+            border-radius: 4px;
+        }
+
+        .from, .to {
+            font-weight: 500;
+            color: #2c3e50;
+            font-size: 14px;
+        }
+
+        .tbl {
+            border-top: 1px solid #e9ecef;
+            padding-top: 12px;
+        }
+
+        .tbl .row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 6px 0;
+        }
+
+        .tbl .row--red {
+            border-top: 2px solid #e74c3c;
+            padding-top: 12px;
+            margin-top: 8px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .tbl .ttl {
+            font-weight: 500;
+            color: #666;
+            font-size: 14px;
+            padding-left: 15px;
+        }
+
+        .tbl .txt {
+            display: flex;
+            
+            gap: 5px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .c-price {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Button styling */
+        .c-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .c-btn--red {
+            background: #e74c3c;
+            color: white;
+        }
+
+        .c-btn--red:hover:not(.disabled) {
+            background: #c0392b;
+        }
+
+        .c-btn.disabled {
+            background: #dc3545;
+            cursor: not-allowed;
+        }
+
+        /* Note styling */
+        .note {
+            font-size: 11px;
+            color: #7f8c8d;
+            margin-top: 3px;
+        }
+
+        /* Hide URL field */
+        .hid_url {
+            display: none;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .c-wrap {
+                flex-direction: column;
+            }
+            
+            .c-wrap__side {
+                width: 100%;
+            }
+            
+            .c-wrap__cont {
+                border-right: none;
+                border-bottom: 1px solid #e0e0e0;
+            }
+        }

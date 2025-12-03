@@ -1,0 +1,192 @@
+/* Căn đều các card tour */
+.row-tai {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.col-md-4 {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+    padding: 15px;
+}
+
+.destination-tai {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.destination-tai:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+/* Phần ảnh to hơn */
+.destination-tai .img {
+    height: 200px;
+    min-height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+.destination-tai:hover .img {
+    transform: scale(1.05);
+}
+
+.destination-tai .img .icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.destination-tai:hover .img .icon {
+    opacity: 1;
+}
+
+.destination-tai .img .icon span {
+    color: white;
+    font-size: 2rem;
+    transform: scale(0.8);
+    transition: all 0.3s ease;
+}
+
+.destination-tai:hover .img .icon span {
+    transform: scale(1.1);
+}
+
+.destination-tai .text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.destination-tai .text .d-flex {
+    flex: 1;
+}
+.taianh{
+    color:black
+}
+.destination-tai .bottom-area {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+/* Căn đều phân trang */
+.block-27 ul.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.block-27 .page-item .page-link {
+    border-radius: 5px;
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    color: #007bff;
+    transition: all 0.3s ease;
+}
+
+.block-27 .page-item.active .page-link {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: white;
+}
+
+.block-27 .page-item .page-link:hover {
+    background-color: #f8f9fa;
+    border-color: #007bff;
+}
+
+/* Căn đều alert thông báo */
+.alert {
+    border-radius: 10px;
+    border: none;
+    padding: 20px;
+}
+
+.alert-info {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.alert-warning {
+    background-color: #fff3e0;
+    color: #ef6c00;
+}
+
+/* Căn đều nội dung trong card */
+.text p.days {
+    margin-bottom: 10px;
+}
+
+.text .two {
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* Responsive cho card tour */
+@media (max-width: 992px) {
+    .col-md-4 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+/* Căn đều icon và text */
+.bottom-area d-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottom-area span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.icon-map-o {
+    margin-right: 5px;
+}
+
+/* Căn đều rating */
+.rate {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.rate i {
+    color: #ffc107;
+}

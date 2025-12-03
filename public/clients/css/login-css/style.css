@@ -1,0 +1,143 @@
+/* --- Tùy chỉnh Modal (Cửa sổ Pop-up) --- */
+/* Đảm bảo Modal nằm ở giữa và có độ rộng đẹp hơn trên màn hình lớn */
+#exampleModal .modal-dialog-ok {
+    
+    max-width: 500px;
+    margin: 1.75rem auto; /* Đẩy xuống một chút từ trên cùng */
+}
+
+#exampleModal .modal-content-ok {
+    
+    border: none;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 90%;
+    
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+#exampleModal .modal-header-ok {
+    border-bottom: none; /* Xóa đường viền header */
+    padding: 10px 20px 0;
+}
+
+/* --- Tùy chỉnh Tabs (Đăng nhập/Đăng ký) --- */
+.tabs-listing .nav-tabs .btn-outline-primary {
+    border-color: #007bff; /* Màu viền nút */
+    color: #007bff; /* Màu chữ */
+    border-radius: 5px;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+}
+
+.tabs-listing .nav-tabs .btn-outline-primary:hover {
+    background-color: #f0f0f0;
+}
+
+/* Trạng thái active của Tab */
+.tabs-listing .nav-tabs .btn-outline-primary.active {
+    background-color: #007bff;
+    color: #fff;
+    border-color: #007bff;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.4);
+    padding: 20px;
+    width: 120px;
+    display: flex;
+}
+
+/* --- Tùy chỉnh Form Fields (Trường nhập liệu) --- */
+.form-group .form-label {
+    margin-bottom: 0.5rem;
+    color: #333; /* Đảm bảo nhãn màu đen dễ đọc */
+    font-weight: 600 !important;
+}
+
+.form-group .form-control {
+    border-radius: 8px; /* Bo tròn góc ô nhập liệu */
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    box-shadow: none; /* Xóa bóng đổ mặc định của Bootstrap */
+}
+
+.form-group .form-control:focus {
+    border-color: #007bff; /* Thay đổi màu viền khi focus */
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25);
+}
+
+/* --- Tùy chỉnh Nút Đăng nhập/Đăng ký --- */
+.d-grid .btn-dark {
+    background-color: #1a1a1a;
+    border-color: #1a1a1a;
+    border-radius: 8px !important; /* Bo tròn góc nút */
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 12px 20px;
+    transition: background-color 0.3s ease;
+    width: 150px;
+    padding: 20px;
+    display:flex;
+}
+
+.d-grid .btn-dark:hover {
+    background-color: #007bff; /* Thay đổi màu khi hover */
+    border-color: #007bff;
+}
+
+/* --- Tùy chỉnh các liên kết phụ (Quên mật khẩu, Chính sách) --- */
+.password {
+    color: #007bff !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.password:hover {
+    text-decoration: underline;
+}
+
+/* Tùy chỉnh check box Remember Me/Privacy Policy */
+.label-body {
+    font-size: 0.95rem;
+}
+/* --- Tùy chỉnh Nút Đăng nhập trong Navbar --- */
+.nav-item .nav-link {
+    /* Đặt thuộc tính chuyển đổi (transition) để tạo hiệu ứng mượt mà */
+    transition: color 0.3s ease, transform 0.3s ease;
+    font-weight: 500;
+    padding: 8px 0; /* Giúp nút không bị quá to */
+}
+
+/* Hiệu ứng khi di chuột (Hover Effect) */
+.nav-item .nav-link:hover {
+    color: #007bff !important; /* Thay đổi màu chữ khi hover (sử dụng màu xanh chính) */
+    transform: translateY(-2px); /* Dịch chuyển nút lên 2px */
+    text-decoration: none; /* Đảm bảo không có gạch chân */
+}
+
+/* Hiệu ứng focus (khi click hoặc tab) */
+.nav-item .nav-link:focus {
+    outline: none; /* Xóa bỏ outline mặc định */
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.5); /* Thêm box-shadow để dễ nhìn khi focus */
+    border-radius: 4px;
+}
+/*//////////////////////////////////////ẨN OVERLAY ĐỂ HIỂN THỊ FORM LOGIN*/
+/* Ẩn lớp overlay khi modal hiển thị */
+  .modal.show ~ .hero-wrap .overlay,
+  .modal.show .overlay {
+    display: none !important;
+  }
+
+  /* Hoặc chắc chắn overlay không che modal */
+  .hero-wrap .overlay {
+    z-index: 0 !important;
+  }
+
+  .modal {
+    z-index: 9999 !important;
+  }
+
+  .modal-backdrop {
+    z-index: 9998 !important;
+  }
+
